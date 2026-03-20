@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Local caches
+.torch-cache/
+.pytest_cache/
+
+# Generated outputs
+output/
+
+# Optional local inputs (keep folder, ignore contents)
+input/*
+!input/.gitkeep
